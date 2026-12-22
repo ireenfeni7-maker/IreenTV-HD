@@ -1,0 +1,46 @@
+name: Update MAC & Build M3U Playlist
+
+on:
+  # ম্যানুয়ালি রান করার সময় নতুন MAC দেওয়ার জন্য
+  workflow_dispatch:
+    inputs:
+      new_mac:
+        description: 'নতুন MAC Address দিন (যেমন: 00:1A:79:1D:12:35)'
+        required: true
+        type: string
+
+  # নতুন .m3u8 ফাইল যোগ বা পরিবর্তন করলে অটোমেটিক playlist.m3u আপডেট হবে
+  push:
+    branches:
+      - main
+    paths:
+      - '*.m3u8'
+      - 'update_playlist.py'
+
+permissions:
+  contents: write
+
+jobs:
+  build-m3u:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update MAC and Generate playlist.m3u
+        env:
+          NEW_MAC: ${{ github.event.inputs.new_mac || vars.DEFAULT_MAC }}
+        run: python update_playlist.py
+
+      - name: Commit and Push Changes
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add *.m3u8 playlist.m3u
+          git diff --staged --quiet || git commit -m "Auto update MAC and rebuild playlist.m3u"
+          git push
