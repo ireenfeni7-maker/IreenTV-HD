@@ -51,6 +51,8 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373189&ex
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=911353&extension=m3u8
 #EXTINF:-1 tvg-name="JALSHA MOVIES HD",JALSHA MOVIES HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908656&extension=m3u8
+#EXTINF:-1 tvg-name="LA LIGA HYPERMOTION  FHD",LA LIGA HYPERMOTION  FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=587349&extension=m3u8
 #EXTINF:-1 tvg-name="M+ LA LIGA FHD",M+ LA LIGA FHD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=699395&extension=m3u8
 #EXTINF:-1 tvg-name="MINIPLEX HD",MINIPLEX HD
