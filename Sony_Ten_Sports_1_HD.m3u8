@@ -1,7 +1,4 @@
 #EXTM3U
-#EXT-X-VERSION:1
-#EXT-X-MEDIA-SEQUENCE:1
-#EXT-X-TARGETDURATION:1
-#EXT-X-DISCONTINUITY-SEQUENCE:2
-#EXTINF:1,
-http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=5550000
+http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373200&extension=m3u8
