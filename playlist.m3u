@@ -1,0 +1,145 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="&PICTURES HD",&PICTURES HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=944620&extension=m3u8
+#EXTINF:-1 tvg-name="&TV HD",&TV HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=944622&extension=m3u8
+#EXTINF:-1 tvg-name="AND XPLOR HD",AND XPLOR HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=372925&extension=m3u8
+#EXTINF:-1 tvg-name="ANIMAL PLANET ENGLISH",ANIMAL PLANET ENGLISH
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373327&extension=m3u8
+#EXTINF:-1 tvg-name="ANIMAL PLANET HINDI",ANIMAL PLANET HINDI
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373327&extension=m3u8
+#EXTINF:-1 tvg-name="A SPORTS FHD",A SPORTS FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=911320&extension=m3u8
+#EXTINF:-1 tvg-name="A SPORTS HD",A SPORTS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=911321&extension=m3u8
+#EXTINF:-1 tvg-name="B4U MUSIC HD",B4U MUSIC HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=372970&extension=m3u8
+#EXTINF:-1 tvg-name="COLORS BANGLA FHD",COLORS BANGLA FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908665&extension=m3u8
+#EXTINF:-1 tvg-name="COLORS BANGLA HD",COLORS BANGLA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908654&extension=m3u8
+#EXTINF:-1 tvg-name="COLORS CINEPLEX HD",COLORS CINEPLEX HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=944627&extension=m3u8
+#EXTINF:-1 tvg-name="COLORS HD",COLORS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=944612&extension=m3u8
+#EXTINF:-1 tvg-name="COLORS INFINITY HD",COLORS INFINITY HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373338&extension=m3u8
+#EXTINF:-1 tvg-name="CRICBUZZ HD",CRICBUZZ HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=809382&extension=m3u8
+#EXTINF:-1 tvg-name="DISCOVERY ENGLISH",DISCOVERY ENGLISH
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373326&extension=m3u8
+#EXTINF:-1 tvg-name="DISCOVERY HINDI",DISCOVERY HINDI
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373036&extension=m3u8
+#EXTINF:-1 tvg-name="DISNEY HINDI",DISNEY HINDI
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=372986&extension=m3u8
+#EXTINF:-1 tvg-name="EUROSPORTS HD",EUROSPORTS HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373194&extension=m3u8
+#EXTINF:-1 tvg-name="FOX CRICKET 501 FHD",FOX CRICKET 501 FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=809389&extension=m3u8
+#EXTINF:-1 tvg-name="HUM TV FHD",HUM TV FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373189&extension=m3u8
+#EXTINF:-1 tvg-name="HUM TV HD",HUM TV HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=911353&extension=m3u8
+#EXTINF:-1 tvg-name="JALSHA MOVIES HD",JALSHA MOVIES HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908656&extension=m3u8
+#EXTINF:-1 tvg-name="MINIPLEX HD",MINIPLEX HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373023&extension=m3u8
+#EXTINF:-1 tvg-name="MNX HD",MNX HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=372982&extension=m3u8
+#EXTINF:-1 tvg-name="NATIONAL GEOGRAPHIC ENGLISH",NATIONAL GEOGRAPHIC ENGLISH
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373324&extension=m3u8
+#EXTINF:-1 tvg-name="NATIONAL GEOGRAPHIC HINDI",NATIONAL GEOGRAPHIC HINDI
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373017&extension=m3u8
+#EXTINF:-1 tvg-name="NAT GEO WILD HINDI",NAT GEO WILD HINDI
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373018&extension=m3u8
+#EXTINF:-1 tvg-name="NICK HD",NICK HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373136&extension=m3u8
+#EXTINF:-1 tvg-name="POGO KIDS",POGO KIDS
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=372993&extension=m3u8
+#EXTINF:-1 tvg-name="PTV SPORTS FHD",PTV SPORTS FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=911324&extension=m3u8
+#EXTINF:-1 tvg-name="PTV SPORTS HD",PTV SPORTS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=911324&extension=m3u8
+#EXTINF:-1 tvg-name="SANGEET BANGLA HD",SANGEET BANGLA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908672&extension=m3u8
+#EXTINF:-1 tvg-name="SKY SPORTS PREMIER LEAGUE FHD",SKY SPORTS PREMIER LEAGUE FHD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=394557&extension=m3u8
+#EXTINF:-1 tvg-name="SONY BBC EARTH HINDI",SONY BBC EARTH HINDI
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373071&extension=m3u8
+#EXTINF:-1 tvg-name="SONY MAX HD",SONY MAX HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373074&extension=m3u8
+#EXTINF:-1 tvg-name="SONY PIX HD",SONY PIX HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=943971&extension=m3u8
+#EXTINF:-1 tvg-name="SONY SAB HD",SONY SAB HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=944604&extension=m3u8
+#EXTINF:-1 tvg-name="STAR BHARAT HD",STAR BHARAT HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=943734&extension=m3u8
+#EXTINF:-1 tvg-name="STAR GOLD 2 HD",STAR GOLD 2 HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=372926&extension=m3u8
+#EXTINF:-1 tvg-name="STAR GOLD HD",STAR GOLD HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=737323&extension=m3u8
+#EXTINF:-1 tvg-name="STAR GOLD ROMANCE HD",STAR GOLD ROMANCE HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=1433164&extension=m3u8
+#EXTINF:-1 tvg-name="STAR GOLD SELECT HD",STAR GOLD SELECT HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=737325&extension=m3u8
+#EXTINF:-1 tvg-name="STAR GOLD THRILLIS HD",STAR GOLD THRILLIS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373005&extension=m3u8
+#EXTINF:-1 tvg-name="STAR JALSHA HD",STAR JALSHA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908682&extension=m3u8
+#EXTINF:-1 tvg-name="STAR MAA HD",STAR MAA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373490&extension=m3u8
+#EXTINF:-1 tvg-name="STAR MAA MOVIES HD",STAR MAA MOVIES HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373496&extension=m3u8
+#EXTINF:-1 tvg-name="STAR MOVIES HD",STAR MOVIES HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373304&extension=m3u8
+#EXTINF:-1 tvg-name="STAR MOVIES SELECT HD",STAR MOVIES SELECT HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373320&extension=m3u8
+#EXTINF:-1 tvg-name="STAR PLUS HD",STAR PLUS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=671571&extension=m3u8
+#EXTINF:-1 tvg-name="STAR SPORTS 1 HD",STAR SPORTS 1 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373206&extension=m3u8
+#EXTINF:-1 tvg-name="STAR SPORTS 2 HD",STAR SPORTS 2 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373204&extension=m3u8
+#EXTINF:-1 tvg-name="STAR SPORTS SELECT 1 HD",STAR SPORTS SELECT 1 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373202&extension=m3u8
+#EXTINF:-1 tvg-name="STAR SPORTS SELECT 2 HD",STAR SPORTS SELECT 2 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373201&extension=m3u8
+#EXTINF:-1 tvg-name="SUN BANGLA HD",SUN BANGLA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908685&extension=m3u8
+#EXTINF:-1 tvg-name="SUN MUSIC HD",SUN MUSIC HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908568&extension=m3u8
+#EXTINF:-1 tvg-name="SUN TV HD",SUN TV HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908570&extension=m3u8
+#EXTINF:-1 tvg-name="Sony Ten Sports 1 HD",Sony Ten Sports 1 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373200&extension=m3u8
+#EXTINF:-1 tvg-name="Sony Ten Sports 2 HD",Sony Ten Sports 2 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373199&extension=m3u8
+#EXTINF:-1 tvg-name="Sony Ten Sports 3 HD",Sony Ten Sports 3 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373198&extension=m3u8
+#EXTINF:-1 tvg-name="Sony Ten Sports 5 HD",Sony Ten Sports 5 HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373196&extension=m3u8
+#EXTINF:-1 tvg-name="TEN SPORTS HD",TEN SPORTS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373119&extension=m3u8
+#EXTINF:-1 tvg-name="T SPORTS HD",T SPORTS HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908649&extension=m3u8
+#EXTINF:-1 tvg-name="Tata Sky Bollywood Premier HD",Tata Sky Bollywood Premier HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373006&extension=m3u8
+#EXTINF:-1 tvg-name="UNITE8 SPORTS 1 HD",UNITE8 SPORTS 1 HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373312&extension=m3u8
+#EXTINF:-1 tvg-name="WILLOW CRICKET HD",WILLOW CRICKET HD
+http://main.light-ott.net/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373197&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE BANGLA HD",ZEE BANGLA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908681&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE CINEMALU HD",ZEE CINEMALU HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373485&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE CINEMA HD",ZEE CINEMA HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=735399&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE TAMIL HD",ZEE TAMIL HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=908574&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE TELUGU HD",ZEE TELUGU HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=373484&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE TV HD",ZEE TV HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=735398&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE ZEST HD",ZEE ZEST HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1a:79:f5:0F:AD&stream=1433161&extension=m3u8
