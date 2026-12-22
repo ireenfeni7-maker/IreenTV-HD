@@ -33,8 +33,6 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373326&ex
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373036&extension=m3u8
 #EXTINF:-1 tvg-name="DISNEY HINDI",DISNEY HINDI
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=372986&extension=m3u8
-#EXTINF:-1 tvg-name="ESPN",ESPN
-http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1287&extension=m3u8
 #EXTINF:-1 tvg-name="ESPN 2",ESPN 2
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1286&extension=m3u8
 #EXTINF:-1 tvg-name="ESPN 3",ESPN 3
