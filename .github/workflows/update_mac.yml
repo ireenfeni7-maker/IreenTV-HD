@@ -1,46 +1,121 @@
-name: Update MAC & Build M3U Playlist
+name: Auto Update M3U8 & Rebuild Playlist
 
 on:
-  # ম্যানুয়ালি রান করার সময় নতুন MAC দেওয়ার জন্য
-  workflow_dispatch:
-    inputs:
-      new_mac:
-        description: 'নতুন MAC Address দিন (যেমন: 00:1A:79:1D:12:35)'
-        required: true
-        type: string
-
-  # নতুন .m3u8 ফাইল যোগ বা পরিবর্তন করলে অটোমেটিক playlist.m3u আপডেট হবে
   push:
     branches:
       - main
     paths:
+      - 'config.txt'
       - '*.m3u8'
-      - 'update_playlist.py'
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: 'New Base URL (ফাঁকা রাখলে config.txt থেকে নেবে)'
+        required: false
+        default: ''
+      mac_address:
+        description: 'New MAC Address (ফাঁকা রাখলে config.txt থেকে নেবে)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
 
 jobs:
-  build-m3u:
+  update-streams:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Update MAC and Generate playlist.m3u
+      - name: Update M3U8 files and build playlist.m3u
         env:
-          NEW_MAC: ${{ github.event.inputs.new_mac || vars.DEFAULT_MAC }}
-        run: python update_playlist.py
-
-      - name: Commit and Push Changes
+          INPUT_URL: ${{ github.event.inputs.base_url }}
+          INPUT_MAC: ${{ github.event.inputs.mac_address }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
         run: |
-          git config --local user.name "github-actions[bot]"
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add *.m3u8 playlist.m3u
-          git diff --staged --quiet || git commit -m "Auto update MAC and rebuild playlist.m3u"
-          git push
+          python3 - << 'EOF'
+          import os
+          import glob
+          import re
+          from urllib.parse import quote
+
+          config_file = "config.txt"
+          config = {}
+
+          if os.path.exists(config_file):
+              with open(config_file, "r", encoding="utf-8") as f:
+                  for line in f:
+                      line = line.strip()
+                      if "=" in line and not line.startswith("#"):
+                          k, v = line.split("=", 1)
+                          config[k.strip()] = v.strip()
+
+          input_url = os.environ.get("INPUT_URL", "").strip()
+          input_mac = os.environ.get("INPUT_MAC", "").strip()
+
+          base_url = (input_url or config.get("BASE_URL", "")).rstrip("?")
+          mac_addr = input_mac or config.get("MAC_ADDRESS", "")
+
+          if not base_url or not mac_addr:
+              raise ValueError("BASE_URL বা MAC_ADDRESS পাওয়া যায়নি! অনুগ্রহ করে config.txt চেক করুন।")
+
+          # workflow_dispatch দিয়ে নতুন কিছু দিলে config.txt-ও আপডেট রাখবে
+          with open(config_file, "w", encoding="utf-8") as f:
+              f.write(f"BASE_URL={base_url}\n")
+              f.write(f"MAC_ADDRESS={mac_addr}\n")
+
+          repo = os.environ["REPO"]
+          branch = os.environ["BRANCH"]
+
+          m3u8_files = sorted(glob.glob("*.m3u8"))
+          playlist_lines = ["#EXTM3U"]
+
+          for filename in m3u8_files:
+              with open(filename, "r", encoding="utf-8") as f:
+                  lines = f.read().splitlines()
+
+              updated_lines = []
+              for line in lines:
+                  stripped = line.strip()
+                  if stripped.startswith(("http://", "https://")) and "?" in stripped:
+                      _, query = stripped.split("?", 1)
+                      if re.search(r"(^|&)mac=[^&]*", query):
+                          new_query = re.sub(
+                              r"(^|&)mac=[^&]*",
+                              lambda m: f"{m.group(1)}mac={mac_addr}",
+                              query,
+                          )
+                      else:
+                          new_query = f"mac={mac_addr}&{query}"
+                      updated_lines.append(f"{base_url}?{new_query}")
+                  else:
+                      updated_lines.append(line)
+
+              with open(filename, "w", encoding="utf-8") as f:
+                  f.write("\n".join(updated_lines) + "\n")
+
+              channel_name = os.path.splitext(filename)[0].replace("_", " ")
+              raw_url = f"https://raw.githubusercontent.com/{repo}/refs/heads/{branch}/{quote(filename)}"
+              playlist_lines.append(f"#EXTINF:-1,{channel_name}")
+              playlist_lines.append(raw_url)
+
+          with open("playlist.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(playlist_lines) + "\n")
+          EOF
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add config.txt playlist.m3u
+          compgen -G "*.m3u8" > /dev/null && git add *.m3u8
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-update MAC/URL and rebuild playlist.m3u [skip ci]"
+            git push
+          fi
