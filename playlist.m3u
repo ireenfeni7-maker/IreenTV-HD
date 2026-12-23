@@ -89,6 +89,8 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=809375&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=809374&extension=m3u8
 #EXTINF:-1 tvg-name="SKY SPORTS NZ 7 HD",SKY SPORTS NZ 7 HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=809373&extension=m3u8
+#EXTINF:-1 tvg-name="SKY SPORTS NZ 8 HD",SKY SPORTS NZ 8 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=809372&extension=m3u8
 #EXTINF:-1 tvg-name="SKY SPORTS PREMIER LEAGUE FHD",SKY SPORTS PREMIER LEAGUE FHD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=394557&extension=m3u8
 #EXTINF:-1 tvg-name="SONY BBC EARTH HINDI",SONY BBC EARTH HINDI
