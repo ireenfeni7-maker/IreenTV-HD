@@ -1,0 +1,2 @@
+BASE_URL=http://line.tivi-one.net:80/play/live.php
+MAC_ADDRESS=00:1A:79:1D:12:35
