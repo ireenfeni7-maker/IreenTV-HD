@@ -8,7 +8,7 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=372925&ex
 #EXTINF:-1 tvg-name="ANIMAL PLANET ENGLISH",ANIMAL PLANET ENGLISH
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373327&extension=m3u8
 #EXTINF:-1 tvg-name="ANIMAL PLANET HINDI",ANIMAL PLANET HINDI
-http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373327&extension=m3u8
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373327&extension=m3u8
 #EXTINF:-1 tvg-name="A SPORTS FHD",A SPORTS FHD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=911320&extension=m3u8
 #EXTINF:-1 tvg-name="A SPORTS HD",A SPORTS HD
