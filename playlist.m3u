@@ -160,7 +160,7 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373006&ex
 #EXTINF:-1 tvg-name="UNITE8 SPORTS 1 HD",UNITE8 SPORTS 1 HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373312&extension=m3u8
 #EXTINF:-1 tvg-name="WILLOW CRICKET HD",WILLOW CRICKET HD
-http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373197&extension=m3u8
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373197&extension=m3u8
 #EXTINF:-1 tvg-name="ZEE BANGLA HD",ZEE BANGLA HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908681&extension=m3u8
 #EXTINF:-1 tvg-name="ZEE CINEMALU HD",ZEE CINEMALU HD
