@@ -100,7 +100,7 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=394557&ex
 #EXTINF:-1 tvg-name="SONY BBC EARTH HINDI",SONY BBC EARTH HINDI
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373071&extension=m3u8
 #EXTINF:-1 tvg-name="SONY MAX HD",SONY MAX HD
-http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373074&extension=m3u8
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373074&extension=m3u8
 #EXTINF:-1 tvg-name="SONY PIX HD",SONY PIX HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=943971&extension=m3u8
 #EXTINF:-1 tvg-name="SONY SAB HD",SONY SAB HD
