@@ -45,6 +45,8 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1284&exte
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373194&extension=m3u8
 #EXTINF:-1 tvg-name="FOX CRICKET 501 FHD",FOX CRICKET 501 FHD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=809389&extension=m3u8
+#EXTINF:-1 tvg-name="GEO SUPER HD",GEO SUPER HD
+http://line.tivi-one.net:80/play/live.php?mac=00:1B:79:39:03:73&stream=809399&extension=m3u8
 #EXTINF:-1 tvg-name="HUM TV FHD",HUM TV FHD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373189&extension=m3u8
 #EXTINF:-1 tvg-name="HUM TV HD",HUM TV HD
