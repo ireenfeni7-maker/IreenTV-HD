@@ -130,7 +130,7 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373320&ex
 #EXTINF:-1 tvg-name="STAR PLUS HD",STAR PLUS HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=671571&extension=m3u8
 #EXTINF:-1 tvg-name="STAR SPORTS 1 HD",STAR SPORTS 1 HD
-http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373206&extension=m3u8
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373206&extension=m3u8
 #EXTINF:-1 tvg-name="STAR SPORTS 2 HD",STAR SPORTS 2 HD
 http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373204&extension=m3u8
 #EXTINF:-1 tvg-name="STAR SPORTS SELECT 1 HD",STAR SPORTS SELECT 1 HD
