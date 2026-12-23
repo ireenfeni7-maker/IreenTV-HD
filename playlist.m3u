@@ -150,7 +150,7 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373199&ex
 #EXTINF:-1 tvg-name="Sony Ten Sports 3 HD",Sony Ten Sports 3 HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373198&extension=m3u8
 #EXTINF:-1 tvg-name="Sony Ten Sports 5 HD",Sony Ten Sports 5 HD
-http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=373196&extension=m3u8
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373196&extension=m3u8
 #EXTINF:-1 tvg-name="TEN SPORTS HD",TEN SPORTS HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373119&extension=m3u8
 #EXTINF:-1 tvg-name="T SPORTS HD",T SPORTS HD
