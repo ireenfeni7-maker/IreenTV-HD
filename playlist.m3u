@@ -82,7 +82,7 @@ http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=809379&ex
 #EXTINF:-1 tvg-name="SKY SPORTS NZ 2 HD",SKY SPORTS NZ 2 HD
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=809378&extension=m3u8
 #EXTINF:-1 tvg-name="SKY SPORTS NZ 3 HD",SKY SPORTS NZ 3 HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=809377&extension=m3u8
+http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=809377&extension=m3u8
 #EXTINF:-1 tvg-name="SKY SPORTS NZ 4 HD",SKY SPORTS NZ 4 HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=809376&extension=m3u8
 #EXTINF:-1 tvg-name="SKY SPORTS NZ 5 HD",SKY SPORTS NZ 5 HD
