@@ -43,6 +43,10 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DA
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_2_HD.m3u8
 #EXTINF:-1,DAZN 3 HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_3_HD.m3u8
+#EXTINF:-1,DAZN LA LIGA FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_LA_LIGA_FHD.m3u8
+#EXTINF:-1,DAZN LA LIGA HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_LA_LIGA_HD.m3u8
 #EXTINF:-1,DISCOVERY ENGLISH
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DISCOVERY_ENGLISH.m3u8
 #EXTINF:-1,DISCOVERY HINDI
@@ -53,10 +57,18 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DI
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN.m3u8
 #EXTINF:-1,ESPN 2
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2.m3u8
+#EXTINF:-1,ESPN 2 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2_FHD.m3u8
 #EXTINF:-1,ESPN 3
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3.m3u8
+#EXTINF:-1,ESPN 3 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3_FHD.m3u8
 #EXTINF:-1,ESPN 4
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4.m3u8
+#EXTINF:-1,ESPN 4 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4_FHD.m3u8
+#EXTINF:-1,ESPN FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_FHD.m3u8
 #EXTINF:-1,EUROSPORTS HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/EUROSPORTS_HD.m3u8
 #EXTINF:-1,FOX CRICKET 501 FHD
@@ -71,8 +83,14 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/HU
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/JALSHA_MOVIES_HD.m3u8
 #EXTINF:-1,LA LIGA HYPERMOTION  FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/LA_LIGA_HYPERMOTION%20_FHD.m3u8
+#EXTINF:-1,LA LIGA HYPERMOTION  HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/LA_LIGA_HYPERMOTION%20_HD.m3u8
 #EXTINF:-1,M+ LA LIGA FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/M%2B_LA_LIGA_FHD.m3u8
+#EXTINF:-1,M+ LA LIGA HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/M%2B_LA_LIGA_HD.m3u8
+#EXTINF:-1,MBC BOLLYWOOD FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/MBC_BOLLYWOOD_FHD.m3u8
 #EXTINF:-1,MINIPLEX HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/MINIPLEX_HD.m3u8
 #EXTINF:-1,MNX HD
@@ -187,6 +205,10 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SU
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SUN_MUSIC_HD.m3u8
 #EXTINF:-1,SUN TV HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SUN_TV_HD.m3u8
+#EXTINF:-1,SUPERSPORT CRICKET HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SUPERSPORT_CRICKET_HD.m3u8
+#EXTINF:-1,SUPERSPORT PREMIER LEAGUE HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SUPERSPORT_PREMIER_LEAGUE_HD.m3u8
 #EXTINF:-1,Sony Ten Sports 1 HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Sony_Ten_Sports_1_HD.m3u8
 #EXTINF:-1,Sony Ten Sports 2 HD
