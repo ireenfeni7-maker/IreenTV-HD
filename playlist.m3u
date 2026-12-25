@@ -149,8 +149,8 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DA
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_LA_LIGA_HD.m3u8
 #EXTINF:-1 tvg-id="ESPN2.nl" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/espn_2.png" group-title="Sports",ESPN 2
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2.m3u8
-#EXTINF:-1 tvg-id="ESPN2.nl" tvg-name="ESPN 2 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/espn_2.png" group-title="Sports",ESPN 2 FHD
-https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2_FHD.m3u8
+#EXTINF:-1 tvg-id="ESPN_2_NL_FHD" tvg-name="ESPN 2 NL FHD" tvg-logo="" group-title="Sports",ESPN 2 NL FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2_NL_FHD.m3u8
 #EXTINF:-1 tvg-id="ESPN_3_NL_FHD" tvg-name="ESPN 3 NL FHD" tvg-logo="" group-title="Sports",ESPN 3 NL FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3_NL_FHD.m3u8
 #EXTINF:-1 tvg-id="ESPN_3_NL_HD" tvg-name="ESPN 3 NL HD" tvg-logo="" group-title="Sports",ESPN 3 NL HD
