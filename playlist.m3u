@@ -157,8 +157,8 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ES
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3_FHD.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/espn_4.png" group-title="Sports",ESPN 4
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/espn_4.png" group-title="Sports",ESPN 4 FHD
-https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4_FHD.m3u8
+#EXTINF:-1 tvg-id="ESPN_4_NL_FHD" tvg-name="ESPN 4 NL FHD" tvg-logo="" group-title="Sports",ESPN 4 NL FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4_NL_FHD.m3u8
 #EXTINF:-1 tvg-id="ESPN_NL_FHD" tvg-name="ESPN NL FHD" tvg-logo="" group-title="Sports",ESPN NL FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_NL_FHD.m3u8
 #EXTINF:-1 tvg-id="ESPN_NL_HD" tvg-name="ESPN NL HD" tvg-logo="" group-title="Sports",ESPN NL HD
