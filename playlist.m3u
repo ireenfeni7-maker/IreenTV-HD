@@ -195,8 +195,16 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/PT
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/PTV_SPORTS_HD.m3u8
 #EXTINF:-1 tvg-id="SkySport1.de" tvg-name="Premiere Sports 1 UK" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/premiere_sport_1.png" group-title="Sports",Premiere Sports 1 UK
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Premiere_Sports_1_UK.m3u8
+#EXTINF:-1 tvg-id="SkySport1.de" tvg-name="Premiere Sports 1 UK FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/premiere_sport_1.png" group-title="Sports",Premiere Sports 1 UK FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Premiere_Sports_1_UK_FHD.m3u8
+#EXTINF:-1 tvg-id="SkySport1.de" tvg-name="Premiere Sports 1 UK HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/premiere_sport_1.png" group-title="Sports",Premiere Sports 1 UK HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Premiere_Sports_1_UK_HD.m3u8
 #EXTINF:-1 tvg-id="SkySport2.de" tvg-name="Premiere Sports 2 UK" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/premiere_sport_2.png" group-title="Sports",Premiere Sports 2 UK
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Premiere_Sports_2_UK.m3u8
+#EXTINF:-1 tvg-id="SkySport2.de" tvg-name="Premiere Sports 2 UK FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/premiere_sport_2.png" group-title="Sports",Premiere Sports 2 UK FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Premiere_Sports_2_UK_FHD.m3u8
+#EXTINF:-1 tvg-id="SkySport2.de" tvg-name="Premiere Sports 2 UK HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/premiere_sport_2.png" group-title="Sports",Premiere Sports 2 UK HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Premiere_Sports_2_UK_HD.m3u8
 #EXTINF:-1 tvg-id="SkySportsCricket.ie" tvg-name="SKY SPORTS CRICKET HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sky_sport_cricket.png" group-title="Sports",SKY SPORTS CRICKET HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SKY_SPORTS_CRICKET_HD.m3u8
 #EXTINF:-1 tvg-id="SkySportFootball.it" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sky_sport_football.png" group-title="Sports",SKY SPORTS FOOTBALL FHD
