@@ -147,21 +147,21 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DA
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_LA_LIGA_FHD.m3u8
 #EXTINF:-1 tvg-id="DAZNLaLiga.uk" tvg-name="DAZN LA LIGA HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/DAZN_LA_LIGA_FHD.png" group-title="Sports",DAZN LA LIGA HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DAZN_LA_LIGA_HD.m3u8
-#EXTINF:-1 tvg-id="ESPN_2_NL_FHD" tvg-name="ESPN 2 NL FHD" tvg-logo="" group-title="Sports",ESPN 2 NL FHD
+#EXTINF:-1 tvg-id="ESPN_2_NL_FHD" tvg-name="ESPN 2 NL FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_2_NL.png" group-title="Sports",ESPN 2 NL FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2_NL_FHD.m3u8
-#EXTINF:-1 tvg-id="ESPN_2_NL_HD" tvg-name="ESPN 2 NL HD" tvg-logo="" group-title="Sports",ESPN 2 NL HD
+#EXTINF:-1 tvg-id="ESPN_2_NL_HD" tvg-name="ESPN 2 NL HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_2_NL.png" group-title="Sports",ESPN 2 NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2_NL_HD.m3u8
-#EXTINF:-1 tvg-id="ESPN_3_NL_FHD" tvg-name="ESPN 3 NL FHD" tvg-logo="" group-title="Sports",ESPN 3 NL FHD
+#EXTINF:-1 tvg-id="ESPN_3_NL_FHD" tvg-name="ESPN 3 NL FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_3_NL.png" group-title="Sports",ESPN 3 NL FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3_NL_FHD.m3u8
-#EXTINF:-1 tvg-id="ESPN_3_NL_HD" tvg-name="ESPN 3 NL HD" tvg-logo="" group-title="Sports",ESPN 3 NL HD
+#EXTINF:-1 tvg-id="ESPN_3_NL_HD" tvg-name="ESPN 3 NL HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_3_NL.png" group-title="Sports",ESPN 3 NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3_NL_HD.m3u8
-#EXTINF:-1 tvg-id="ESPN_4_NL_FHD" tvg-name="ESPN 4 NL FHD" tvg-logo="" group-title="Sports",ESPN 4 NL FHD
+#EXTINF:-1 tvg-id="ESPN_4_NL_FHD" tvg-name="ESPN 4 NL FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_4_NL.png" group-title="Sports",ESPN 4 NL FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4_NL_FHD.m3u8
-#EXTINF:-1 tvg-id="ESPN_4_NL_HD" tvg-name="ESPN 4 NL HD" tvg-logo="" group-title="Sports",ESPN 4 NL HD
+#EXTINF:-1 tvg-id="ESPN_4_NL_HD" tvg-name="ESPN 4 NL HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_4_NL.png" group-title="Sports",ESPN 4 NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4_NL_HD.m3u8
-#EXTINF:-1 tvg-id="ESPN_NL_FHD" tvg-name="ESPN NL FHD" tvg-logo="" group-title="Sports",ESPN NL FHD
+#EXTINF:-1 tvg-id="ESPN_NL_FHD" tvg-name="ESPN NL FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_NL.png" group-title="Sports",ESPN NL FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_NL_FHD.m3u8
-#EXTINF:-1 tvg-id="ESPN_NL_HD" tvg-name="ESPN NL HD" tvg-logo="" group-title="Sports",ESPN NL HD
+#EXTINF:-1 tvg-id="ESPN_NL_HD" tvg-name="ESPN NL HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/ESPN_NL.png" group-title="Sports",ESPN NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_NL_HD.m3u8
 #EXTINF:-1 tvg-id="Eurosport.fr" tvg-name="EUROSPORTS HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/EUROSPORTS_HD.jpg" group-title="Sports",EUROSPORTS HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/EUROSPORTS_HD.m3u8
