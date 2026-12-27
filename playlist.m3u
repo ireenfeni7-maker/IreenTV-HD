@@ -23,6 +23,8 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/CO
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/COLORS_HD.m3u8
 #EXTINF:-1 tvg-id="ColorsInfinity.in" tvg-name="COLORS INFINITY HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/colors_infinity.png" group-title="Entertainment",COLORS INFINITY HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/COLORS_INFINITY_HD.m3u8
+#EXTINF:-1 tvg-id="GEMEntertainment.tr" tvg-name="GEO ENTERTAINMENT HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/GEO%20ENTERTAINMENT.png" group-title="Entertainment",GEO ENTERTAINMENT HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/GEO_ENTERTAINMENT_HD.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/hum_tv.png" group-title="Entertainment",HUM TV FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/HUM_TV_FHD.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/hum_tv.png" group-title="Entertainment",HUM TV HD
@@ -115,6 +117,8 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ZE
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ZEE_CINEMALU_HD.m3u8
 #EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U MUSIC HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/b4u_music.png" group-title="Music",B4U MUSIC HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/B4U_MUSIC_HD.m3u8
+#EXTINF:-1 tvg-id="TVPlus.ge" tvg-name="MTV PLUS HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/mtv_plus.png" group-title="Music",MTV PLUS HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/MTV_PLUS_HD.m3u8
 #EXTINF:-1 tvg-id="SangeetBangla.in" tvg-name="SANGEET BANGLA HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sangeet_bangla.png" group-title="Music",SANGEET BANGLA HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SANGEET_BANGLA_HD.m3u8
 #EXTINF:-1 tvg-id="SunGeminiMusic.in" tvg-name="SUN MUSIC HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sun_music.png" group-title="Music",SUN MUSIC HD
