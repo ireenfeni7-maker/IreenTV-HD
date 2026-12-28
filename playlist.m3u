@@ -183,6 +183,8 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ES
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/EUROSPORTS_HD.m3u8
 #EXTINF:-1 tvg-id="FOX_CRICKET_501_FHD" tvg-name="FOX CRICKET 501 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/FOX_CRICKET_501.png" group-title="Sports",FOX CRICKET 501 FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/FOX_CRICKET_501_FHD.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-name="FUBO SPORTS NETWORK HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/logos/fubo_sport_network.png" group-title="Sports",FUBO SPORTS NETWORK HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/FUBO_SPORTS_NETWORK_HD.m3u8
 #EXTINF:-1 tvg-id="GeoSuper.pk" tvg-name="GEO SUPER HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/GEO_SUPER.png" group-title="Sports",GEO SUPER HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/GEO_SUPER_HD.m3u8
 #EXTINF:-1 tvg-id="LaLigaHypermotion.es" tvg-name="LA LIGA HYPERMOTION  FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/LA_LIGA_HYPERMOTION%20_FHD.png" group-title="Sports",LA LIGA HYPERMOTION  FHD
