@@ -13,7 +13,7 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/NA
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/NATIONAL_GEOGRAPHIC_ENGLISH.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.au" tvg-name="NATIONAL GEOGRAPHIC HINDI" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/national_geographic.png" group-title="Documentary",NATIONAL GEOGRAPHIC HINDI
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/NATIONAL_GEOGRAPHIC_HINDI.m3u8
-#EXTINF:-1 tvg-id="AbuSurraTV.ly" tvg-name="&TV HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/%26TV_HD.webp" group-title="Entertainment",&TV HD
+#EXTINF:-1 tvg-id="AndTV.in" tvg-name="&TV HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/%26TV_HD.webp" group-title="Entertainment",&TV HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/%26TV_HD.m3u8
 #EXTINF:-1 tvg-id="ColorsBangla.in" tvg-name="COLORS BANGLA FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/colors_bangla.png" group-title="Entertainment",COLORS BANGLA FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/COLORS_BANGLA_FHD.m3u8
@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ZE
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ZEE_TELUGU_HD.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in" tvg-name="ZEE TV HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/zee_tv.png" group-title="Entertainment",ZEE TV HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ZEE_TV_HD.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.ru" tvg-name="DISNEY HINDI" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/DISNEY_HD.webp" group-title="Kids",DISNEY HINDI
+#EXTINF:-1 tvg-id="DisneyChannel.be" tvg-name="DISNEY HINDI" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/DISNEY_HD.webp" group-title="Kids",DISNEY HINDI
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DISNEY_HINDI.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="NICK HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/NICK_HD.png" group-title="Kids",NICK HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/NICK_HD.m3u8
@@ -121,7 +121,7 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/B4
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/MTV_PLUS_HD.m3u8
 #EXTINF:-1 tvg-id="SangeetBangla.in" tvg-name="SANGEET BANGLA HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sangeet_bangla.png" group-title="Music",SANGEET BANGLA HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SANGEET_BANGLA_HD.m3u8
-#EXTINF:-1 tvg-id="SunGeminiMusic.in" tvg-name="SUN MUSIC HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sun_music.png" group-title="Music",SUN MUSIC HD
+#EXTINF:-1 tvg-id="SunMusic.in" tvg-name="SUN MUSIC HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sun_music.png" group-title="Music",SUN MUSIC HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SUN_MUSIC_HD.m3u8
 #EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-name="SONY BBC EARTH HINDI" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sony_bbc_earth.png" group-title="News",SONY BBC EARTH HINDI
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SONY_BBC_EARTH_HINDI.m3u8
@@ -257,7 +257,7 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/So
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Sony_Ten_Sports_3_HD.m3u8
 #EXTINF:-1 tvg-id="SonySportsTen5.in" tvg-name="Sony Ten Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/sony_ten_sport_5.png" group-title="Sports",Sony Ten Sports 5 HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Sony_Ten_Sports_5_HD.m3u8
-#EXTINF:-1 tvg-id="CTSport.cz" tvg-name="T SPORTS HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/T_sports_hd.png" group-title="Sports",T SPORTS HD
+#EXTINF:-1 tvg-id="TSports.bd" tvg-name="T SPORTS HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/T_sports_hd.png" group-title="Sports",T SPORTS HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/T_SPORTS_HD.m3u8
 #EXTINF:-1 tvg-id="SonySportsTen1.in" tvg-name="TEN SPORTS HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/TEN_SPORTS_HD.png" group-title="Sports",TEN SPORTS HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/TEN_SPORTS_HD.m3u8
