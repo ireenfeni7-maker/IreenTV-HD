@@ -133,12 +133,48 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/A_
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN_MOVIES_ACTION_2_HD.m3u8
 #EXTINF:-1 tvg-id="beINMovies1Premiere.qa" tvg-name="BEIN MOVIES PREMIER 1 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/bein_movies_premier_1.png" group-title="Sports",BEIN MOVIES PREMIER 1 HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN_MOVIES_PREMIER_1_HD.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="BEIN SPORTS 1 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_1.png" group-title="Sports",BEIN SPORTS 1 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%201%20FHD.m3u8
 #EXTINF:-1 tvg-id="BEIN_SPORTS_1_FR_FHD" tvg-name="BEIN SPORTS 1 FR FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_1_FR.png" group-title="Sports",BEIN SPORTS 1 FR FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN_SPORTS_1_FR_FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="BEIN SPORTS 1 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_1.png" group-title="Sports",BEIN SPORTS 1 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%201%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="BEIN SPORTS 2 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_2.png" group-title="Sports",BEIN SPORTS 2 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%202%20FHD.m3u8
 #EXTINF:-1 tvg-id="BEIN_SPORTS_2_FR_FHD" tvg-name="BEIN SPORTS 2 FR FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_2_FR.png" group-title="Sports",BEIN SPORTS 2 FR FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN_SPORTS_2_FR_FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="BEIN SPORTS 2 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_2.png" group-title="Sports",BEIN SPORTS 2 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%202%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa" tvg-name="BEIN SPORTS 3 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_3.png" group-title="Sports",BEIN SPORTS 3 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%203%20FHD.m3u8
 #EXTINF:-1 tvg-id="BEIN_SPORTS_3_FR_FHD" tvg-name="BEIN SPORTS 3 FR FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_3_FR.png" group-title="Sports",BEIN SPORTS 3 FR FHD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN_SPORTS_3_FR_FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa" tvg-name="BEIN SPORTS 3 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_3.png" group-title="Sports",BEIN SPORTS 3 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%203%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa" tvg-name="BEIN SPORTS 4 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_4.png" group-title="Sports",BEIN SPORTS 4 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%204%20FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa" tvg-name="BEIN SPORTS 4 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_4.png" group-title="Sports",BEIN SPORTS 4 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%204%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa" tvg-name="BEIN SPORTS 5 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_5.png" group-title="Sports",BEIN SPORTS 5 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%205%20FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa" tvg-name="BEIN SPORTS 5 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_5.png" group-title="Sports",BEIN SPORTS 5 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%205%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa" tvg-name="BEIN SPORTS 6 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_6.png" group-title="Sports",BEIN SPORTS 6 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%206%20FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa" tvg-name="BEIN SPORTS 6 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_6.png" group-title="Sports",BEIN SPORTS 6 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%206%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa" tvg-name="BEIN SPORTS 7 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_7.png" group-title="Sports",BEIN SPORTS 7 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%207%20FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa" tvg-name="BEIN SPORTS 7 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_7.png" group-title="Sports",BEIN SPORTS 7 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%207%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa" tvg-name="BEIN SPORTS 8 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_8.png" group-title="Sports",BEIN SPORTS 8 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%208%20FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa" tvg-name="BEIN SPORTS 8 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_8.png" group-title="Sports",BEIN SPORTS 8 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%208%20HD.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa" tvg-name="BEIN SPORTS 9 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_9.png" group-title="Sports",BEIN SPORTS 9 FHD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%209%20FHD.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa" tvg-name="BEIN SPORTS 9 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/BEIN_SPORTS_9.png" group-title="Sports",BEIN SPORTS 9 HD
+https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/BEIN%20SPORTS%209%20HD.m3u8
 #EXTINF:-1 tvg-id="CRICBUZZ_HD" tvg-name="CRICBUZZ HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/CRICBUZZ_HD.png" group-title="Sports",CRICBUZZ HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/CRICBUZZ_HD.m3u8
 #EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1 FHD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/DAZN_1.png" group-title="Sports",DAZN 1 FHD
